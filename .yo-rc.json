@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.3",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.12.0"
+    },
+    "version": "1.18.2",
+    "libraryName": "sp-fx-all-solutions",
+    "libraryId": "b7f5f74b-d11e-41fb-b608-d17ae8768e1e",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "SPFxAllSolutions",
+    "solutionShortDescription": "SPFxAllSolutions description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
