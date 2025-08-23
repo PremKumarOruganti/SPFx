@@ -9,11 +9,20 @@
           "manifest": "./src/webparts/spFxCrudOperations/SpFxCrudOperationsWebPart.manifest.json"
         }
       ]
+    },
+    "ac-header-and-footer-application-customizer": {
+      "components": [
+        {
+          "entrypoint": "./lib/extensions/acHeaderAndFooter/AcHeaderAndFooterApplicationCustomizer.js",
+          "manifest": "./src/extensions/acHeaderAndFooter/AcHeaderAndFooterApplicationCustomizer.manifest.json"
+        }
+      ]
     }
   },
   "externals": {},
   "localizedResources": {
     "SpFxCrudOperationsWebPartStrings": "lib/webparts/spFxCrudOperations/loc/{locale}.js",
-    "ControlStrings": "node_modules/@pnp/spfx-controls-react/lib/loc/{locale}.js"
+    "ControlStrings": "node_modules/@pnp/spfx-controls-react/lib/loc/{locale}.js",
+    "AcHeaderAndFooterApplicationCustomizerStrings": "lib/extensions/acHeaderAndFooter/loc/{locale}.js"
   }
 }

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+    <ClientSideComponentInstance
+        Title="AcHeaderAndFooter"
+        Location="ClientSideExtension.ApplicationCustomizer"
+        ComponentId="f039efc3-a84b-4ea1-b4b9-093bcb6bc308"
+        Properties="{&quot;testMessage&quot;:&quot;Test message&quot;}">
+    </ClientSideComponentInstance>
+</Elements>

@@ -30,7 +30,13 @@
         "title": "sp-fx-all-solutions Feature",
         "description": "The feature that activates elements of the sp-fx-all-solutions solution.",
         "id": "46eb87b4-0f0d-4bf6-bf21-5cfe2fe0f384",
-        "version": "1.0.0.0"
+        "version": "1.0.0.0",
+        "assets": {
+          "elementManifests": [
+            "elements.xml",
+            "ClientSideInstance.xml"
+          ]
+        }
       }
     ]
   },

@@ -2,5 +2,30 @@
   "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
   "port": 4321,
   "https": true,
-  "initialPage": "https://{tenantDomain}/_layouts/workbench.aspx"
+  "initialPage": "https://{tenantDomain}/_layouts/workbench.aspx",
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://dhruvwebstack.sharepoint.com/sites/Prem/SitePages/Home.aspx",
+      "customActions": {
+        "f039efc3-a84b-4ea1-b4b9-093bcb6bc308": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "testMessage": "Test message"
+          }
+        }
+      }
+    },
+    "acHeaderAndFooter": {
+      "pageUrl": "https://dhruvwebstack.sharepoint.com/sites/Prem/SitePages/Home.aspx",
+      "customActions": {
+        "f039efc3-a84b-4ea1-b4b9-093bcb6bc308": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "HeaderColor": "red",
+            "testMessage": "Test message"
+          }
+        }
+      }
+    }
+  }
 }
